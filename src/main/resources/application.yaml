@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: cache
+
+server:
+  port: 8080
+
+cache:
+  node:
+    host: 127.0.0.1
+    ports: 9000,9001,9002
+    max-size: 10000
